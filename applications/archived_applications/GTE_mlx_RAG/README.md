@@ -37,4 +37,4 @@ python3 query_gte.py --question "Explain 2.2.- Hybrid MossFormer and Recurrent M
 
 ## Sample response 
 
-![image](../../assets/GTE.png)
+![image](../../../assets/GTE.png)

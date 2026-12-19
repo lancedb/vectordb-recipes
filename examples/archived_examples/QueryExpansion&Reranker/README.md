@@ -1,7 +1,7 @@
 <a href="https://colab.research.google.com/github/lancedb/vectordb-recipes/blob/main/examples/QueryExpansion&Reranker/main.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
 ## Enhancing RAG with Query Expansion & Reranking Models
-![image](../../assets/query-expansion.png)
+![image](../../../assets/query-expansion.png)
 
 
 ### Overview

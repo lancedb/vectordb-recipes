@@ -30,6 +30,6 @@ The --reload flag enables auto-reload so the server will restart upon file chang
 2. Upload the pdf
 3. Ask the quetions based on your pdf
 
-![image](../../assets/chatbot_fastapi.png)
+![image](../../../assets/chatbot_fastapi.png)
 
 

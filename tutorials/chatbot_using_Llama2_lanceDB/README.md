@@ -22,7 +22,7 @@ This example utilizes two PDF files which can be download from [here](https://gi
 
 Dive into the world of context-aware chatbots by starting with our Colab walkthrough. It's an interactive guide that takes you through the process step by step.
 
-Colab walkthrough - <a href="https://colab.research.google.com/github/lancedb/vectordb-recipes/blob/main/tutorials/chatbot_using_Llama2_&_lanceDB/main.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+Colab walkthrough - <a href="https://colab.research.google.com/github/lancedb/vectordb-recipes/blob/main/tutorials/chatbot_using_Llama2_lanceDB/main.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
 ### Learn More in Our Blog
 

@@ -2,7 +2,7 @@
 This project introduces a healthcare-related Retrieval-Augmented Generation (RAG) chatbot, designed to deliver quick  responses to medical inquiries. Utilizing  OpenBioLLM-Llama3 / openai llm and the NeuML's PubMedBERT for embedding,
 this chatbot is adept at processing and responding to medical data queries.
 
-![image](../../assets/chatbot_medical.png)
+![image](../../../assets/chatbot_medical.png)
 
 ## Key Features
 ### Language Model: 
