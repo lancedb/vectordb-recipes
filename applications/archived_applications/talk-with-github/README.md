@@ -29,7 +29,7 @@ ollama pull qwen
 ```
 
 ### Youtube Demo
-![demo_img](../../assets/talk-with-github.jpg)
+![demo_img](../../../assets/talk-with-github.jpg)
 
 You are ready to start
 

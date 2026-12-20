@@ -1,6 +1,6 @@
 # Movie Recommendation using Emebeddings and VectorDB
 
-![alt text](../../assets/movie-recommendation-with-genre.png)
+![alt text](../../../assets/movie-recommendation-with-genre.png)
 
 This example  provides a comprehensive guide on creating a movie recommendation system by leveraging the power of Embeddings and VectorDB. We'll explore how combining these two techniques can significantly enhance the recommendation experience, addressing key challenges faced by traditional systems. 
 
