@@ -140,6 +140,7 @@ These projects provide tools to compare AI-generated responses against reference
 ||||
 | [Monitoring and Tracing RAG using HoneyHive](./examples/HoneyHive_x_LanceDB/) | <a href="https://colab.research.google.com/github/lancedb/vectordb-recipes/blob/main/examples/HoneyHive_x_LanceDB/HoneyHive_x_LanceDB.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>   [![LLM](https://img.shields.io/badge/openai-api-white)](#) [![beginner](https://img.shields.io/badge/beginner-B5FF33)](#)|  |
 | [Evaluating RAG with RAGAs](./examples/Evaluating_RAG_with_RAGAs/) | <a href="https://colab.research.google.com/github/lancedb/vectordb-recipes/blob/main/examples/Evaluating_RAG_with_RAGAs/Evaluating_RAG_with_RAGAs.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>   [![LLM](https://img.shields.io/badge/openai-api-white)](#) [![intermediate](https://img.shields.io/badge/intermediate-FFDA33)](#)|  |
+| [Audit a full-text upgrade at different retrieval depths](./examples/retrieval-budget/) | [Notebook](./examples/retrieval-budget/retrieval-budget.ipynb) |  |
 ||||
 
 ### AI Agents
