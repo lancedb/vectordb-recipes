@@ -1,9 +1,6 @@
 import express from "express";
 import fs from "fs";
 import {
-  LanceDB
-} from "@langchain/community/vectorstores/lancedb";
-import {
   connect
 } from "@lancedb/lancedb";
 import path from "path";
